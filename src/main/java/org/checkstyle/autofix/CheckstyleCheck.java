@@ -15,6 +15,17 @@
 // limitations under the License.
 ///////////////////////////////////////////////////////////////////////////////////////////////
 
+/**
+ * Represents a Checkstyle rule used in the auto-fix workflow.
+ *
+ * <p>This class encapsulates metadata about a Checkstyle check and serves
+ * as a link between reported Checkstyle violations and the corresponding
+ * OpenRewrite auto-fix recipes.</p>
+ *
+ * <p>It helps identify which Checkstyle rules are supported for automatic
+ * fixes and provides the necessary context for applying those fixes.</p>
+ */
+
 package org.checkstyle.autofix;
 
 public record CheckstyleCheck(
