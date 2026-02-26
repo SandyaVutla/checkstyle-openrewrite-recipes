@@ -35,7 +35,19 @@ import org.checkstyle.autofix.recipe.NumericalPrefixesInfixesSuffixesCharacterCa
 import org.checkstyle.autofix.recipe.RedundantImport;
 import org.checkstyle.autofix.recipe.UpperEll;
 import org.openrewrite.Recipe;
-
+/**
+ * Registry for all available Checkstyle OpenRewrite recipes.
+ *
+ * <p>This class maintains a centralized collection of recipes that are used
+ * to automatically fix Checkstyle violations using OpenRewrite.</p>
+ *
+ * <p>It provides a clear mapping between Checkstyle rule identifiers and
+ * their corresponding auto-fix recipes, making it easier to manage and
+ * extend supported fixes.</p>
+ *
+ * <p>This registry plays a key role in the auto-fix workflow by ensuring
+ * the correct recipe is selected and applied for a given Checkstyle issue.</p>
+ */
 public final class CheckstyleRecipeRegistry {
 
     private static final EnumMap<CheckFullName, Function<List<CheckstyleViolation>,
